@@ -238,12 +238,12 @@ const ChatWidget: React.FC = () => {
               <p className="text-xs text-gray-500">
                 Powered by{' '}
                 <a
-                  href="https://safehouse-ethiopia.org/" 
+                  href="https://medafri.com/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-purple-600 hover:text-purple-700 font-medium transition-colors duration-200"
                 >
-                  SafeHouse AI
+                  Medafri ai
                 </a>
                 {' '}• Confidential & Secure
               </p>
